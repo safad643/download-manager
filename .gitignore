@@ -1,0 +1,3 @@
+/target
+*.log
+.download_manager_state.json
